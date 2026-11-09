@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.env
+*.json
+*.csv
+
+# Local, unpublished notes (this repo is public).
+*.local.md
