@@ -1,0 +1,8 @@
+version: 2
+updates:
+  # No Dockerfile and no third-party packages (standard library only), so only the
+  # workflow's actions need watching.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
